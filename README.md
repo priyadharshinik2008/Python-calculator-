@@ -1,6 +1,5 @@
 # Python-calculator-
-A simple calculator project  using python # 
-# Python Calculator
+A simple calculator project  using python.
 
 ## About
 A simple calculator using Python.

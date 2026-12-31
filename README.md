@@ -9,6 +9,10 @@ A simple calculator using Python.
 - Subtraction
 - Multiplication
 - Division
+- Square
+- Cube
+- Square Root
+- Power
 
 ## Technology
 Python
